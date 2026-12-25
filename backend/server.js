@@ -5,7 +5,10 @@ require('dotenv').config();
 const app = express();
 
 app.use(cors({
-  origin: 'https://saina-sun.github.io'
+  origin: [
+    'https://saina-sun.github.io',
+    'http://localhost:3000'
+  ]
 }));
 
 app.use(express.json({ limit: '1mb' }));
