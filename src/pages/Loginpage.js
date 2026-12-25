@@ -7,11 +7,11 @@ function Loginpage() {
   inputRef.current.focus();
 }, []);
   return (
-    <main style={{ width: "100%", height: "100%" }}>
-      <div style={{ display: "flex", justifyContent: "flex-start", alignContent: "flex-start", top: "5px", left: "5px" }}>
+    <main className="loginpage" style={{ width: "100%", height: "100%" }}>
+      <div style={{ display: "flex", justifyContent: "flex-end", alignContent: "flex-start", top: "5px", left: "5px" }}>
         <h2>ChatGPT</h2>
       </div>
-      <div style={{ display: "flex", justifyContent: "center", flexDirection: "column",  alignContent: "center" }}>
+      <div  className="loginpagediv" style={{ display: "flex", justifyContent: "center", flexDirection: "column",  alignContent: "center" }}>
         <div style={{ display: "flex", justifyContent: "center", alignContent: "center", fontSize: "30px", marginBottom: "10px" }}>
           <p>Log in or sign up</p>
         </div>
@@ -45,7 +45,7 @@ function Loginpage() {
         </div>
 
 
-        <div style={{display:"flex",justifyContent:"center",alignItems:"center",flexDirection:"column",bottom:"2px",position:"fixed",left:"50%",transform: "translateX(-50%)"}}>
+        <div className="loginterm"style={{display:"flex",justifyContent:"center",alignItems:"center",flexDirection:"column",bottom:"2px",position:"fixed",left:"50%",transform: "translateX(-50%)"}}>
           <img style={{width:"40px",height:"auto"}} src={`${process.env.PUBLIC_URL}/photo/content_1.svg`} alt="SVG"  />
           <p >{<NavLink className="textLink">Terms of use</NavLink>} | {<NavLink className="textLink">Privacy policy</NavLink>}</p>
         </div>

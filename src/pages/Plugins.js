@@ -8,24 +8,27 @@ function Plugins() {
   return (
 
     <>
-      <main style={{ width: "100%", height: "100%" }}>
+      <main className="Pluginspage" style={{ width: "100%", overflowY: "visible", height: "auto", minHeight: "100vh" }}>
+        <div className="mobile-header">
+         
+        </div>
         <div style={{ display: "flex", gap: "5px", right: "10px", marginRight: "10px", top: "5px", left: "5px", justifyContent: "flex-end" }} >
-          <button className="login" style={{ width: "65px", height: "50px", backgroundColor: "#E8E8E8", color: "black", borderRadius: "50px", border: "solid #E8E8E8 1px", fontWeight: "bold" }}>Log in</button>
+          <button className="login" style={{ width: "65px", height: "50px", backgroundColor: "#E8E8E8", color: "black", borderRadius: "50px", border: "solid #E8E8E8 1px", fontWeight: "bold",zIndex:"1000" }}>Log in</button>
           <button className='mobile' style={{ width: "120px", height: "50px", backgroundColor: "#212121", color: "white", borderRadius: "50px", border: "solid #414141 1px", fontWeight: "bold" }}>Sign up for free</button>
         </div >
 
-        <div className="mainPlugs" style={{ margin: "0 auto", padding: "0px 100px", width: "100%" }}>
-          <div style={{ display: "flex", flexDirection: "row", justifyContent: "space-between", width: "100%" }}>
+        <div className="mainPlugs" style={{ margin: "0 auto", padding: "0px 100px", width: "100%"}}>
+          <div className="pluginstop" style={{ display: "flex", flexDirection: "row", justifyContent: "space-between", width: "100%" }}>
             <div >
               <h2>Plugins</h2>
               <p>Work with ChatGPT across your favorite tools.</p>
             </div>
-            <div style={{ border: "solid 1px gray", borderRadius: "50px", padding: "2px", height: "30px", alignContent: "center", gap: "2px", padding: "5px" }}>
+            <div className="plugininput" style={{ border: "solid 1px gray", borderRadius: "50px", padding: "2px", height: "30px", alignContent: "center", gap: "2px", padding: "5px", marginTop: "15px", width: "20%" }}>
               <img src={`${process.env.PUBLIC_URL}/photo/inline-svg-4.svg`} alt="SVG" style={{ width: "15px", height: "15px", marginRight: "2px" }} />
               <input type="text" placeholder="Search Plugins" style={{ backgroundColor: "transparent", outline: "none", border: "none", color: "white" }}></input>
             </div>
           </div>
-          <div style={{marginTop:"30px"}}>
+          <div style={{ marginTop: "30px" }}>
             <p>Popular</p>
           </div>
           <div style={{ display: "flex", justifyContent: "center" }}>
@@ -38,14 +41,14 @@ function Plugins() {
               <Plugs image="content11.png" title="GitHub" explain="Triage PRs, issues, CI, and publish flows" />
             </div>
           </div>
-          <div className="plugs"style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px",borderRadius:"15px",padding:"10px" }}>
+          <div className="plugs" style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px", borderRadius: "15px", padding: "10px" }}>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", zIndex: "1", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_2 (2).png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "2", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_3 (2).png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "3", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_47.png`} /></div>
-            <div style={{ display: "flex", justifyContent: "flex-start",alignContent:"center", margin: "10px", fontSize: "10px" }}><p>See Outlook Email, Supabase, and more</p></div>
+            <div style={{ display: "flex", justifyContent: "flex-start", alignContent: "center", margin: "10px", fontSize: "10px" }}><p>See Outlook Email, Supabase, and more</p></div>
 
           </div>
-          <div style={{marginTop:"30px"}}>
+          <div style={{ marginTop: "30px" }}>
             <p>New & Noteworthy</p>
           </div>
           <div style={{ display: "flex", justifyContent: "center" }}>
@@ -58,17 +61,17 @@ function Plugins() {
               <Plugs image="content_38.png" title="Superpowers" explain="Make your agents better devs" />
             </div>
           </div>
-          <div className="plugs"style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px",borderRadius:"15px",padding:"10px" }}>
+          <div className="plugs" style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px", borderRadius: "15px", padding: "10px" }}>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", zIndex: "1", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_41.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "2", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_13.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "3", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_1.svg`} /></div>
-            <div style={{ display: "flex", justifyContent: "flex-start",alignContent:"center", margin: "10px", fontSize: "10px" }}><p>See Figma, Atlassian, and more</p></div>
+            <div style={{ display: "flex", justifyContent: "flex-start", alignContent: "center", margin: "10px", fontSize: "10px" }}><p>See Figma, Atlassian, and more</p></div>
 
           </div>
-          <div style={{marginTop:"30px"}}>
+          <div style={{ marginTop: "30px" }}>
             <p>Small Business</p>
           </div>
-          <div className="mainpldiv"style={{ display: "flex", justifyContent: "center" }}>
+          <div className="mainpldiv" style={{ display: "flex", justifyContent: "center" }}>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(350px, 1fr))", gap: " 5px", justifyContent: "center", width: "100%" }}>
               <Plugs image="content_48.png" title="Dropbox" explain="Find, create, and take action" />
               <Plugs image="content_70.png" title="HubSpot" explain="Insights to action in HubSpot" />
@@ -78,17 +81,17 @@ function Plugins() {
               <Plugs image="content_41.png" title="Figma" explain="Create designs, ship to code" />
             </div>
           </div>
-          <div className="plugs"style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px",borderRadius:"15px",padding:"10px" }}>
+          <div className="plugs" style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px", borderRadius: "15px", padding: "10px" }}>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", zIndex: "1", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_62.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "2", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_15.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "3", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content123.svg`} /></div>
-            <div style={{ display: "flex", justifyContent: "flex-start",alignContent:"center", margin: "10px", fontSize: "10px" }}><p>See Slack, Shopify, and more </p></div>
+            <div style={{ display: "flex", justifyContent: "flex-start", alignContent: "center", margin: "10px", fontSize: "10px" }}><p>See Slack, Shopify, and more </p></div>
 
           </div>
-          <div style={{marginTop:"30px"}}>
+          <div style={{ marginTop: "30px" }}>
             <p>Productivity</p>
           </div>
-          <div className="mainpldiv"style={{ display: "flex", justifyContent: "center" }}>
+          <div className="mainpldiv" style={{ display: "flex", justifyContent: "center" }}>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(350px, 1fr))", gap: " 5px", justifyContent: "center", width: "100%" }}>
               <Plugs image="content_47.png" title="Firecrawl" explain="Search and extract web data" />
               <Plugs image="content_66.png" title="Notion" explain="Create docs, tasks, databases" />
@@ -98,14 +101,14 @@ function Plugins() {
               <Plugs image="content_31.png" title="Metricool" explain="Analyze and schedule posts" />
             </div>
           </div>
-          <div className="plugs"style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px",borderRadius:"15px",padding:"10px" }}>
+          <div className="plugs" style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px", borderRadius: "15px", padding: "10px" }}>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", zIndex: "1", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_1.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "2", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_7.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "3", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_46.png`} /></div>
-            <div style={{ display: "flex", justifyContent: "flex-start",alignContent:"center", margin: "10px", fontSize: "10px" }}><p>See Asana, Fathom, and more</p></div>
+            <div style={{ display: "flex", justifyContent: "flex-start", alignContent: "center", margin: "10px", fontSize: "10px" }}><p>See Asana, Fathom, and more</p></div>
 
           </div>
-           <div style={{marginTop:"30px"}}>
+          <div style={{ marginTop: "30px" }}>
             <p>Creativity</p>
           </div>
           <div className="mainpldiv" style={{ display: "flex", justifyContent: "center" }}>
@@ -118,14 +121,14 @@ function Plugins() {
               <Plugs image="content_5.png" title="Mobbin" explain="Find UI & UX design references" />
             </div>
           </div>
-          <div className="plugs"style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px",borderRadius:"15px",padding:"10px" }}>
+          <div className="plugs" style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px", borderRadius: "15px", padding: "10px" }}>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", zIndex: "1", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_40.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "2", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_10.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "3", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_25.png`} /></div>
-            <div style={{ display: "flex", justifyContent: "flex-start",alignContent:"center", margin: "10px", fontSize: "10px" }}><p>See invideo, Creative Claw, and more</p></div>
+            <div style={{ display: "flex", justifyContent: "flex-start", alignContent: "center", margin: "10px", fontSize: "10px" }}><p>See invideo, Creative Claw, and more</p></div>
 
           </div>
-          <div className="mainpldiv"style={{marginTop:"30px"}}>
+          <div className="mainpldiv" style={{ marginTop: "30px" }}>
             <p>Developer Tools</p>
           </div>
           <div style={{ display: "flex", justifyContent: "center" }}>
@@ -138,11 +141,11 @@ function Plugins() {
               <Plugs image="content_5.png" title="Mobbin" explain="Find UI & UX design references" />
             </div>
           </div>
-          <div className="plugs"style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px",borderRadius:"15px",padding:"10px" }}>
+          <div className="plugs" style={{ display: "flex", justifyContent: "flex-start", margin: "10px", fontSize: "10px", borderRadius: "15px", padding: "10px" }}>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", zIndex: "1", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_40.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "2", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_10.png`} /></div>
             <div><img style={{ width: "25px", height: "25px", border: "solid gray 1px", borderRadius: "5px", marginLeft: "-4px", zIndex: "3", backgroundColor: " #000000" }} src={`${process.env.PUBLIC_URL}/photo/content_25.png`} /></div>
-            <div style={{ display: "flex", justifyContent: "flex-start",alignContent:"center", margin: "10px", fontSize: "10px" }}><p>See invideo, Creative Claw, and more</p></div>
+            <div style={{ display: "flex", justifyContent: "flex-start", alignContent: "center", margin: "10px", fontSize: "10px" }}><p>See invideo, Creative Claw, and more</p></div>
 
           </div>
 

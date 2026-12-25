@@ -45,14 +45,15 @@ height:" 18px" , position:" absolute",left: "50%",transform:" translateX(-50%)"}
           </ul></div>
           <div style={{marginTop:"auto", justifyContent:"flex-start" , borderTop: "1px solid #1A1A1A"}} >
             <ul >
-            <li className='mainli'><NavLink to="/plan"className="main-link"><img src={`${process.env.PUBLIC_URL}/photo/inline-svg-15.svg`} alt="SVG"/> <span className="label">See plans and princing</span><img className={`img${isOpen ?  "show":"hide"}`}src={`${process.env.PUBLIC_URL}/photo/12.png`} style={{marginLeft: "auto"}}/></NavLink></li>
+            
             <li className='mainli'><NavLink to="/settings"className="main-link"><img src={`${process.env.PUBLIC_URL}/photo/inline-svg-17.svg`} alt="SVG"/><span className="label">Settings</span></NavLink></li>
             <li className='mainli'><NavLink to="/help"className="main-link"><img src={`${process.env.PUBLIC_URL}/photo/inline-svg-18.svg`} alt="SVG"/><span className="label">Help</span><img className={`img${isOpen ? "show":"hide"}`} src={`${process.env.PUBLIC_URL}/photo/12.png`} style={{marginLeft: "auto"}}/></NavLink></li>           
           </ul></div>
           <div   className={isOpen ? 'reqOpen' : 'reqClosed'}>
             <h2>Get responses tailored to you</h2>
             <p>Log in to get answers based on saved chats, plus create images and upload files</p>
-            <button>Log in</button>
+            
+            <NavLink  to="/deep-research"><button>Log in</button></NavLink>
           </div>
         </div>
         

@@ -27,9 +27,10 @@ function App() {
           <Route path="deep-research" element={<Loginpage />} />
           <Route path="plan" element={<Plan />} />
           <Route path="settings" element={<Settings />} />
-          <Route path="help" element={<Help />} />
+         
         </Route>
-
+           <Route path="/help" element={<Help />} />
+ 
       </Routes>
     </BrowserRouter>
   );
