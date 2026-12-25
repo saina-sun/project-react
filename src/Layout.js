@@ -1,18 +1,21 @@
 import { Outlet } from "react-router-dom";
-import { useState } from "react";
+import { useState, useEffect  } from "react";
 import Sidebar from "./component/sidebar";
 import './App.css';
 import HoverableIcon from './component/HoverableIcon';
 function Layout() {
 
   const [isOpen, setIsOpen] = useState(false);
-
+  const [theme, setTheme] = useState(localStorage.getItem("theme") || "system");
   const toggleMenu = () => {
     setIsOpen(!isOpen);
   };
+  useEffect(() => {
+  localStorage.setItem("theme", theme);
+}, [theme]);
 
   return (
-    <div className="app-wrapper">
+    <div className={`app-wrapper ${theme === "light" ? "light-mode" : ""}`}>
 
       <Sidebar
         isOpen={isOpen}
